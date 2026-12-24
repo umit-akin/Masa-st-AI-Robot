@@ -1,2 +1,2 @@
-# Masa-st-AI-Robot
-Yapay zekalı masa arkasaşı
+# Masaustu-AI-Robot
+Yapay zekalı masa arkadaşı
